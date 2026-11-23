@@ -1,6 +1,6 @@
 # Square-lattice site percolation: partial Lean formalization
 
-**Release v1.1.1 is a PARTIAL formalization, not a completed Lean proof of the
+**Release v1.1.2 is a PARTIAL formalization, not a completed Lean proof of the
 6 x 6 site bound. The concrete boundary dominations D1 and D2 remain explicit
 hypotheses.** The paper checks these comparisons using two independent exact
 programs; that external verification is not a completed Lean computation.
@@ -28,6 +28,14 @@ See `LICENSE`, `NOTICE` and `data/small-native/README.md`.
 [paper v1.1.0](https://doi.org/10.5281/zenodo.23870145).
 The repository tag `v1.1.1` is a packaging and reproducibility patch to the
 partial formalization; it is not a new paper version or completion of D1/D2.
+The repository tag `v1.1.2` is a receipt-only patch: it regenerates
+`checker/sharded/PATCH.sha256`, whose recorded hash for
+`checker/sharded/shards.py` predated a wording change to one string made
+during v1.1.0 packaging, and `SOURCE_MANIFEST.json`. Apart from those two
+files and this README, the tree is byte-identical to `v1.1.1`; in
+particular every Lean, Lake, checker and data source is unchanged, so the
+build and axiom records made for `v1.1.1` apply as they are, and the Lake
+package version in `lakefile.toml` stays `1.1.1`.
 
 ## What is proved, and what is conditional
 
@@ -75,7 +83,7 @@ Install elan and git, then clone this release and run from its root:
 ```sh
 git clone https://github.com/TEAM-42KR/site-percolation-square-lattice-lean.git
 cd site-percolation-square-lattice-lean
-git checkout v1.1.1
+git checkout v1.1.2
 lake exe cache get
 lake build
 ```

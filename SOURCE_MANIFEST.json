@@ -28,8 +28,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9823,
-      "sha256": "0fb2db7a06987ff8f324981906fd6f627f7a6c5fdb3b3ef2fb83a14b88fada33"
+      "bytes": 10358,
+      "sha256": "81f172f63b8e35e22a583d62f693a565b3993a0e55961ce0b85b1856c612a4bc"
     },
     {
       "path": "SitePerc/Base.lean",
@@ -329,7 +329,7 @@
     {
       "path": "checker/sharded/PATCH.sha256",
       "bytes": 280,
-      "sha256": "b2641dcf197f55c9c22134f94b3b439969f92cbb923ff2ae6b19e3c0104c53cd"
+      "sha256": "b8fea2b5618179374bd45e0918308a4f2a285904694c48d316c8642202f7186c"
     },
     {
       "path": "checker/sharded/Producer.lean",
